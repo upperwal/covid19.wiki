@@ -7,8 +7,8 @@ curl --location --request POST 'https://api.cov.social/v1/info/addFraud' \
 --header 'Content-Type: application/json' \
 --data-raw '{
     "phone": <PHONE_NO_OF_THE_SCAMMER>,
-    "upi": <PHONE_NO_OF_THE_SCAMMER>,
-    "account_number": <PHONE_NO_OF_THE_SCAMMER>,
+    "upi": <UPI_OF_THE_SCAMMER>,
+    "account_number": <ACCOUNT_NO_OF_THE_SCAMMER>,
     "comment": <DETAILS_OF_THE_FRAUD>,
     "entity_name": <NAME_NO_OF_THE_SCAMMER>,
     "region": {
