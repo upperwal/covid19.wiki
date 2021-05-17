@@ -35,3 +35,9 @@ curl --location --request POST 'https://api.cov.social/v1/info/findFraud' \
 }'
 ```
 
+3. `getStats` Endpoint: Get total reports, unique phone numbers, unique account numbers and unique UPI IDs.
+
+```
+curl --location --request GET 'https://api.cov.social/v1/info/getStats'
+```
+
