@@ -1,5 +1,7 @@
 ### CoViD Scam Directory API
 
+#### If you are using this API, please add it to this [list](https://github.com/upperwal/covid19/wiki/Who-is-using-CoViD-Scam-Directory-API)
+
 1. `addFraud` Endpoint: This can be used to add a new entry to the database.
 
 ```bash
