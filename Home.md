@@ -31,9 +31,7 @@ curl --location --request POST 'https://api.cov.social/v1/info/addFraud' \
 curl --location --request POST 'https://api.cov.social/v1/info/findFraud' \
 --header 'Content-Type: application/json' \
 --data-raw '{
-    "phone": <SEARCH_TERM>,
-    "upi": <SEARCH_TERM>,
-    "account_number": <SEARCH_TERM>
+    "search": <SEARCH_TERM>
 }'
 ```
 
