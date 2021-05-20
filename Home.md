@@ -37,7 +37,7 @@ curl --location --request POST 'https://api.cov.social/v1/info/findFraud' \
 }'
 ```
 
-2. `findFraudCount` Endpoint: Get the count of fraud entries for the search query. This will also return a view URL where users can be redirected to see the results in detail.
+3. `findFraudCount` Endpoint: Get the count of fraud entries for the search query. This will also return a view URL where users can be redirected to see the results in detail.
 
 ```bash
 curl --location --request POST 'https://api.cov.social/v1/info/findFraudCount' \
