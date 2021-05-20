@@ -23,7 +23,8 @@ curl --location --request POST 'https://api.cov.social/v1/info/addFraud' \
     "reported_by": {
         "phone": <PHONE>,
         "email": <EMAIL>
-    }
+    },
+    "source": <URL_OR_SELF>
 }'
 ```
 
